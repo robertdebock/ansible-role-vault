@@ -13,7 +13,7 @@ galaxy_info:
         - all
     - name: EL
       versions:
-        - "9"
+        - all
     - name: Fedora
       versions:
         # HashiCorp does not publish packages for rawhide or the very latest Fedora.
