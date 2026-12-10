@@ -23,9 +23,9 @@ molecule:
   parallel:
     matrix:
       - image: "debian"
-        tag: "latest"
+        tag: "13"
       - image: "debian"
-        tag: "bookworm"
+        tag: "12"
       - image: "enterpriselinux"
         tag: "10"
       - image: "enterpriselinux"
@@ -33,9 +33,9 @@ molecule:
       - image: "fedora"
         tag: "44"
       - image: "ubuntu"
-        tag: "latest"
+        tag: "24.04"
       - image: "ubuntu"
-        tag: "jammy"
+        tag: "22.04"
 
 galaxy:
   image: python:3.13
