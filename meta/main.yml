@@ -20,8 +20,7 @@ galaxy_info:
         - "44"
     - name: Ubuntu
       versions:
-        - noble
-        - jammy
+        - all
 
   galaxy_tags:
     - vault
